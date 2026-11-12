@@ -2,8 +2,8 @@ let respecConfig = {
 //  useLogo: true,
 //  useLabel: true,
 //  license: "eupl",
-  shortName: "Respec-im-MijnTaken",
-  pubDomain: "im",
+  shortName: "Respec-cim-MijnTaken",
+  pubDomain: "cim",
 
   // Zie de globale property 'localizationStrings/nl' voor de lijst met toegestane specificatie-types
   specType: "IM",
@@ -18,7 +18,7 @@ let respecConfig = {
   //previousPublishDate: "2022-06-24",
   //previousPublishVersion: "0.0.4",
   
-  title: "Informatiemodel MijnTaken",
+  title: "Conceptueel informatiemodel MijnTaken",
   // subtitle: "Tevens een voorbeeld van een gegenereerd Respec document",
   // content: {"mermaid": "", "ch01": "informative", "ch02": ""},
   authors:
