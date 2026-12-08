@@ -10,13 +10,13 @@ let respecConfig = {
   
   // Zie de globale property 'localizationStrings/nl' voor de lijst met toegestane specificatie-statussen
   specStatus: "IO",
-  publishDate: "2026-10-08",
-  publishVersion: "0.6.0",
+  publishDate: "2026-12-08",
+  publishVersion: "0.7.0",
 
   // Zie de globale property 'localizationStrings/nl' voor de lijst met toegestane maturities
-  //previousMaturity: "IO",
-  //previousPublishDate: "2022-06-24",
-  //previousPublishVersion: "0.0.4",
+  previousMaturity: "IO",
+  previousPublishDate: "2026-10-08",
+  previousPublishVersion: "0.6.0",
   
   title: "Conceptueel informatiemodel MijnTaken",
   // subtitle: "Tevens een voorbeeld van een gegenereerd Respec document",
@@ -29,14 +29,45 @@ let respecConfig = {
         companyURL: "https://vng.nl/artikelen/vng-realisatie",
       }
     ],
-//  editors:
-//    [
-//      {
-//        name: "Robert Melskens",
-//        company: "VNG Realisatie",
-//        companyURL: "https://vng.nl/artikelen/vng-realisatie",
-//      }
-//    ],
+  editors:
+    [
+
+      {
+        name: "Joeri Diederen",
+        company: "Gemeente Rotterdam",
+        companyURL: "https://rotterdam.nl",
+      }
+      {
+        name: "Ilja Vorstenbosch",
+        company: "Gemeente Utrecht",
+        companyURL: "https://utrecht.nl",
+      }
+      {
+        name: "Jan Brekelmans",
+        company: "Gemeente Den Haag",
+        companyURL: "https://denhaag.nl",
+      }
+      {
+        name: "Joeri Bekker",
+        company: "Maykin",
+        companyURL: "https://maykin.nl",
+      }
+      {
+        name: "Paul Jansen",
+        company: "VNG Realisatie",
+        companyURL: "https://vng.nl/artikelen/vng-realisatie",
+      }
+      {
+        name: "Jelle de Graaf",
+        company: "VNG Realisatie",
+        companyURL: "https://vng.nl/artikelen/vng-realisatie",
+      }
+      {
+        name: "Rutger ter Borg",
+        company: "VNG Realisatie",
+        companyURL: "https://vng.nl/artikelen/vng-realisatie",
+      }
+    ],
   github: "https://github.com/VNG-Realisatie/MijnTaken-Respec",
 
 //    maxTocLevel: 2,
