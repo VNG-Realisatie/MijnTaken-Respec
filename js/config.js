@@ -36,32 +36,32 @@ let respecConfig = {
         name: "Joeri Diederen",
         company: "Gemeente Rotterdam",
         companyURL: "https://rotterdam.nl",
-      }
+      },
       {
         name: "Ilja Vorstenbosch",
         company: "Gemeente Utrecht",
         companyURL: "https://utrecht.nl",
-      }
+      },
       {
         name: "Jan Brekelmans",
         company: "Gemeente Den Haag",
         companyURL: "https://denhaag.nl",
-      }
+      },
       {
         name: "Joeri Bekker",
         company: "Maykin",
         companyURL: "https://maykin.nl",
-      }
+      },
       {
         name: "Paul Jansen",
         company: "VNG Realisatie",
         companyURL: "https://vng.nl/artikelen/vng-realisatie",
-      }
+      },
       {
         name: "Jelle de Graaf",
         company: "VNG Realisatie",
         companyURL: "https://vng.nl/artikelen/vng-realisatie",
-      }
+      },
       {
         name: "Rutger ter Borg",
         company: "VNG Realisatie",
